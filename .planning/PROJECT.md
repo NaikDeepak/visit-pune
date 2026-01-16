@@ -2,41 +2,43 @@
 
 ## What This Is
 
-The definitive content hub for Pune — a curated, always-current resource for tourists and locals alike. Aggregates restaurants, events, news, and city updates from multiple sources (APIs, scraping, social feeds), uses AI to filter and rank content, with human review for quality control. Not a data dump, but an opinionated guide that says "here's what's actually worth knowing right now."
+The definitive **tourist companion** for Pune. A modern, AI-powered alternative to government tourism sites, designed specifically for out-of-towners. It answers "How do I spend my 2 days in Pune?" with perfect itineraries, curated stays, and iconic food spots.
 
 ## Core Value
 
-**Fresh and curated** — always up-to-date, always worth reading. If it's stale or noise, it doesn't belong here.
+**"The Perfect Trip, Zero Stress."**
+- **Opinionated:** Don't list 50 hotels; list the 3 best for a family.
+- **AI-Personalized:** "I have 6 hours and kids" -> Here is your exact plan.
+- **Modern:** Fast, mobile-first, visual (unlike clunky govt sites).
 
 ## Requirements
 
 ### Validated
 
-- ✓ AI-powered trip planner using Gemini — existing
+- ✓ AI-powered trip planner using Gemini — existing (The Hero Feature)
 - ✓ Place exploration by category/vibes — existing
-- ✓ Event listings synced from SerpAPI — existing
+- ✓ Event listings (Major cultural events only) — existing
 - ✓ Interactive maps with Mapbox — existing
 - ✓ Firebase authentication for admin — existing
 - ✓ Admin dashboard for content management — existing
-- ✓ Firestore database for places and events — existing
+- ✓ Firestore database — existing
 
 ### Active
 
-- [ ] Restaurant/eatery data pipeline — import from Zomato, Google Places, comprehensive then filter
-- [ ] AI-powered content curation — rank, categorize, summarize incoming content
-- [ ] Admin review queue — AI suggests, human approves before publishing
-- [ ] Content hub homepage — latest updates, category browsing, search
-- [ ] News pipeline — scrape local news sites, blogs, filter and curate
-- [ ] Social feed integration — Twitter/X, Instagram for Pune buzz
-- [ ] Official sources integration — PMC, government portals for civic updates
-- [ ] Daily automated sync — scheduled pipelines with review batches
+- [ ] **"Stay" Directory** — Curated list of hotels/homestays (Luxury, Heritage, Budget)
+- [ ] **"Must Eat" Database** — Iconic Pune food (Misal, Bakery) vs just "Restaurants"
+- [ ] **Itinerary Saver** — Save generated plans to user profile/local storage
+- [ ] **Smart Content Pipeline** — Ingest data for tourist spots (timings, ticket prices)
+- [ ] **Admin Curation** — Review queue for "Tourist Worthy" certification
+- [ ] **Homepage Redesign** — Focus on "Plan your Trip" CTA
 
 ### Out of Scope
 
-- Conversational AI/chatbot interface — content hub is the core experience, not chat
-- User-generated content/reviews — curation is editorial, not crowdsourced
-- Booking/reservation features — discovery focus, not transactions
-- Mobile app — web-first, responsive design covers mobile
+- **Local News Aggregation** — Tourists don't care about civic issues.
+- **Daily "Gig" Events** — Small local bands/parties are for locals.
+- **Real-time Traffic/Transit** — Use Google Maps for that.
+- **Booking Engine** — We refer to partners/direct links, don't take money.
+- **Mobile app** — web-first, responsive design covers mobile
 
 ## Context
 
