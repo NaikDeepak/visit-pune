@@ -11,7 +11,7 @@ export async function scrapeHtmlSource(source: IngestionSource): Promise<Partial
       timeout: 10000,
     });
 
-    const $ = cheerio.load(response.data);
+    const $ = cheerio.load(response.data as string);
     const results: Partial<RawImport>[] = [];
 
     // For the MVP, we might want to have specific logic per source or generic selectors

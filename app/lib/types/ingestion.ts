@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-export const IngestionSourceTypeSchema = z.enum(['rss', 'html', 'api']);
+export const IngestionSourceTypeSchema = z.enum(['rss', 'html', 'api', 'social']);
 export type IngestionSourceType = z.infer<typeof IngestionSourceTypeSchema>;
 
 export const ImportStatusSchema = z.enum(['pending', 'processed', 'failed']);
