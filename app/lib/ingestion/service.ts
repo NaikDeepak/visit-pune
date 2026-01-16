@@ -2,6 +2,7 @@ import { getAdminDb } from '../firebase-admin';
 import { INGESTION_SOURCES } from './config';
 import { scrapeHtmlSource } from './scrapers/html-scraper';
 import { scrapeRssSource } from './scrapers/rss-scraper';
+import { scrapeSocialSource } from './scrapers/social-scraper';
 import { IngestionSource, RawImport } from '../types/ingestion';
 import crypto from 'crypto';
 
@@ -43,6 +44,8 @@ export async function runIngestion(sourceId?: string) {
         items = await scrapeRssSource(source);
       } else if (source.type === 'html') {
         items = await scrapeHtmlSource(source);
+      } else if (source.type === 'social') {
+        items = await scrapeSocialSource(source);
       } else {
         throw new Error(`Unsupported source type: ${source.type}`);
       }
